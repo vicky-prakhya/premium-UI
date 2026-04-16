@@ -1,0 +1,201 @@
+Create a high-end premium fashion eCommerce web app using Next.js (App Router) and Tailwind CSS.
+
+The UI/UX should feel like a luxury fashion brand (inspired by brands like Zara, H&M, and Max Fashion), focusing on minimalism, whitespace, typography, and smooth interactions.
+
+---
+
+## DESIGN SYSTEM (VERY IMPORTANT)
+
+* Use a clean color palette:
+
+  * Primary: Black (#000000)
+  * Secondary: White (#FFFFFF)
+  * Accent: Soft gray (#F5F5F5)
+* Typography:
+
+  * Use Google Font "Inter" or "Poppins"
+  * Large bold headings
+  * Clean readable body text
+* Layout:
+
+  * Lots of whitespace (padding: py-16, px-8)
+  * Grid-based design
+  * Max width container (max-w-7xl mx-auto)
+
+---
+
+## PAGES
+
+1. Home Page (Luxury Feel):
+
+* Full-width hero slider with overlay text + CTA buttons
+* Category cards (Men / Women / Kids) with image overlay hover zoom
+* “New Arrivals” section
+* “Trending Now” section
+* Large promotional banners (split layout)
+* Newsletter signup section
+* Smooth scroll animations (fade-in)
+
+2. Collection Page:
+
+* Left sticky filter sidebar:
+
+  * Category
+  * Price range slider
+  * Size
+  * Color swatches
+* Top bar:
+
+  * Sort dropdown (price, rating, newest)
+* Product grid (3–4 columns desktop, responsive)
+
+3. Product Detail Page:
+
+* Left: Image gallery (thumbnail + main image zoom on hover)
+* Right:
+
+  * Product title
+  * Price + discount
+  * ⭐ Ratings + review count
+  * Short description
+  * Variant selectors:
+
+    * Size (buttons)
+    * Color (circular swatches)
+  * Quantity selector
+  * Add to Cart (large premium button)
+  * Wishlist (heart icon)
+* Below:
+
+  * Tabs (Description / Reviews / Details)
+* “You may also like” carousel
+
+4. Cart Drawer:
+
+* Slide-in animation from right
+* Clean item layout with variant info
+* Quantity stepper
+* Subtotal
+* Checkout button (UI only)
+
+5. About Page (brand story style)
+6. Contact Page (minimal form + info)
+
+---
+
+## PREMIUM UI DETAILS
+
+* Product cards:
+
+  * Image hover swap (second image)
+  * Subtle shadow hover
+  * Rating stars
+  * “Quick Add” overlay button
+* Micro-interactions:
+
+  * Smooth transitions (duration-300 ease-in-out)
+  * Button hover scale
+  * Image zoom on hover
+* Skeleton loaders for products
+* Toast notification when item added to cart
+* Sticky header with blur background (backdrop-blur)
+
+---
+
+## DUMMY DATA (HIGH QUALITY)
+
+Create 20–30 fashion products with:
+
+* id
+* name (realistic fashion names)
+* price
+* originalPrice
+* category
+* description (short + long)
+* images (use Unsplash fashion images)
+* rating (random 3.5–5)
+* reviewCount (50–500)
+* variants:
+
+  * sizes: ["S","M","L","XL"]
+  * colors: ["Black","White","Beige","Blue","Olive"]
+
+---
+
+## COMPONENTS
+
+* Navbar (with blur + sticky)
+* Footer (multi-column links)
+* HeroSlider (auto-play)
+* ProductCard (premium style)
+* ProductGrid
+* RatingStars (dynamic)
+* VariantSelector
+* CartDrawer
+* FilterSidebar
+* ToastNotification
+* SkeletonLoader
+
+---
+
+## STATE MANAGEMENT
+
+Use Zustand or React Context for:
+
+* Cart state
+* Wishlist state
+
+---
+
+## ANIMATIONS
+
+* Use Framer Motion for:
+
+  * Page transitions
+  * Fade-in sections
+  * Cart drawer animation
+
+---
+
+## EXTRA PREMIUM FEATURES
+
+* Wishlist (heart toggle)
+* Recently viewed products
+* Breadcrumb navigation
+* “Quick View” modal for products
+* Lazy loading images
+
+---
+
+## PERFORMANCE
+
+* Optimize images using Next.js Image component
+* Use dynamic imports where needed
+
+---
+
+## PROJECT STRUCTURE
+
+/app
+/components
+/context or /store
+/data
+/lib
+/styles
+
+---
+
+## RUNNING
+
+Make sure it runs with:
+npm install
+npm run dev
+
+---
+
+## FINAL OUTPUT
+
+Generate complete working code with all pages connected.
+
+The final website should feel like a real premium fashion brand — not a basic demo.
+Focus heavily on spacing, typography, and smooth UI.
