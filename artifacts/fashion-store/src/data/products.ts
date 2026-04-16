@@ -26,7 +26,7 @@ export const products: Product[] = [
     originalPrice: 249,
     images: [
       "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?w=800&q=80",
-      "https://images.unsplash.com/photo-1594223274836-bbadf1ce5a9c?w=800&q=80"
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80"
     ],
     rating: 4.8,
     reviewCount: 124,
@@ -44,7 +44,7 @@ export const products: Product[] = [
     price: 245,
     images: [
       "https://images.unsplash.com/photo-1610419816001-c8a8e3290632?w=800&q=80",
-      "https://images.unsplash.com/photo-1610419815779-79883f3f22da?w=800&q=80"
+      "https://images.unsplash.com/photo-1554412933-514a83d2f3cd?w=800&q=80"
     ],
     rating: 4.9,
     reviewCount: 89,
@@ -61,7 +61,7 @@ export const products: Product[] = [
     price: 145,
     images: [
       "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800&q=80",
-      "https://images.unsplash.com/photo-1594633313593-cb082fa50b0e?w=800&q=80"
+      "https://images.unsplash.com/photo-1551803091-e20673f15770?w=800&q=80"
     ],
     rating: 4.6,
     reviewCount: 210,
@@ -78,7 +78,7 @@ export const products: Product[] = [
     originalPrice: 225,
     images: [
       "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800&q=80",
-      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800&q=80"
+      "https://images.unsplash.com/photo-1581044777550-4cfa60707c03?w=800&q=80"
     ],
     rating: 4.7,
     reviewCount: 156,
@@ -95,7 +95,7 @@ export const products: Product[] = [
     price: 320,
     images: [
       "https://images.unsplash.com/photo-1559582798-678dfc71ce5e?w=800&q=80",
-      "https://images.unsplash.com/photo-1559582798-678dfc71ce5e?w=800&q=80"
+      "https://images.unsplash.com/photo-1525450824786-227cbef70703?w=800&q=80"
     ],
     rating: 4.8,
     reviewCount: 67,
@@ -129,7 +129,7 @@ export const products: Product[] = [
     price: 110,
     images: [
       "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=800&q=80",
-      "https://images.unsplash.com/photo-1620799140188-3b2a02fd9a77?w=800&q=80"
+      "https://images.unsplash.com/photo-1490578474895-699cd4e2cf59?w=800&q=80"
     ],
     rating: 4.7,
     reviewCount: 189,
@@ -145,7 +145,7 @@ export const products: Product[] = [
     price: 165,
     images: [
       "https://images.unsplash.com/photo-1542272604-780820bb1b53?w=800&q=80",
-      "https://images.unsplash.com/photo-1542272604-780820bb1b53?w=800&q=80"
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800&q=80"
     ],
     rating: 4.5,
     reviewCount: 421,
@@ -161,7 +161,7 @@ export const products: Product[] = [
     price: 85,
     images: [
       "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=800&q=80",
-      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=800&q=80"
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=800&q=80"
     ],
     rating: 4.6,
     reviewCount: 275,
@@ -178,7 +178,7 @@ export const products: Product[] = [
     price: 245,
     images: [
       "https://images.unsplash.com/photo-1638247025967-b4e38f787b76?w=800&q=80",
-      "https://images.unsplash.com/photo-1638247025967-b4e38f787b76?w=800&q=80"
+      "https://images.unsplash.com/photo-1536766768598-e09213fdcf22?w=800&q=80"
     ],
     rating: 4.8,
     reviewCount: 112,
@@ -189,12 +189,12 @@ export const products: Product[] = [
   },
   {
     id: "11",
-    name: "Kids' Denim Overalls",
+    name: "Kids Denim Overalls",
     category: "Kids",
     price: 45,
     images: [
       "https://images.unsplash.com/photo-1519238396265-2ee87bd4362e?w=800&q=80",
-      "https://images.unsplash.com/photo-1519238396265-2ee87bd4362e?w=800&q=80"
+      "https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?w=800&q=80"
     ],
     rating: 4.9,
     reviewCount: 88,
@@ -210,7 +210,7 @@ export const products: Product[] = [
     price: 25,
     images: [
       "https://images.unsplash.com/photo-1522771930-78848d92871d?w=800&q=80",
-      "https://images.unsplash.com/photo-1522771930-78848d92871d?w=800&q=80"
+      "https://images.unsplash.com/photo-1503944583220-79d8926ad5e2?w=800&q=80"
     ],
     rating: 4.6,
     reviewCount: 145,
@@ -226,7 +226,7 @@ export const products: Product[] = [
     price: 135,
     images: [
       "https://images.unsplash.com/photo-1583496661160-c588c4b9fb39?w=800&q=80",
-      "https://images.unsplash.com/photo-1583496661160-c588c4b9fb39?w=800&q=80"
+      "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=800&q=80"
     ],
     rating: 4.4,
     reviewCount: 92,
@@ -242,7 +242,7 @@ export const products: Product[] = [
     price: 95,
     images: [
       "https://images.unsplash.com/photo-1626497764746-6dc36546b388?w=800&q=80",
-      "https://images.unsplash.com/photo-1626497764746-6dc36546b388?w=800&q=80"
+      "https://images.unsplash.com/photo-1617137968427-85924c800a22?w=800&q=80"
     ],
     rating: 4.7,
     reviewCount: 134,
@@ -258,7 +258,7 @@ export const products: Product[] = [
     price: 65,
     images: [
       "https://images.unsplash.com/photo-1514327605112-b887c0e61c0a?w=800&q=80",
-      "https://images.unsplash.com/photo-1514327605112-b887c0e61c0a?w=800&q=80"
+      "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=800&q=80"
     ],
     rating: 4.8,
     reviewCount: 56,
@@ -274,7 +274,7 @@ export const products: Product[] = [
     price: 115,
     images: [
       "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=800&q=80",
-      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=800&q=80"
+      "https://images.unsplash.com/photo-1548366086-7f1b76106622?w=800&q=80"
     ],
     rating: 4.6,
     reviewCount: 198,
@@ -285,12 +285,12 @@ export const products: Product[] = [
   },
   {
     id: "17",
-    name: "Kids' Rain Jacket",
+    name: "Kids Rain Jacket",
     category: "Kids",
     price: 55,
     images: [
       "https://images.unsplash.com/photo-1519689680058-324335c77eba?w=800&q=80",
-      "https://images.unsplash.com/photo-1519689680058-324335c77eba?w=800&q=80"
+      "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=800&q=80"
     ],
     rating: 4.7,
     reviewCount: 76,
@@ -306,7 +306,7 @@ export const products: Product[] = [
     price: 75,
     images: [
       "https://images.unsplash.com/photo-1588117305388-c2631a279f82?w=800&q=80",
-      "https://images.unsplash.com/photo-1588117305388-c2631a279f82?w=800&q=80"
+      "https://images.unsplash.com/photo-1566206091558-7f218b696731?w=800&q=80"
     ],
     rating: 4.5,
     reviewCount: 110,
@@ -322,7 +322,7 @@ export const products: Product[] = [
     price: 85,
     images: [
       "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800&q=80",
-      "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800&q=80"
+      "https://images.unsplash.com/photo-1514222134-b57cbb8ce073?w=800&q=80"
     ],
     rating: 4.9,
     reviewCount: 312,
@@ -338,7 +338,7 @@ export const products: Product[] = [
     price: 120,
     images: [
       "https://images.unsplash.com/photo-1620956557849-052e434f0c43?w=800&q=80",
-      "https://images.unsplash.com/photo-1620956557849-052e434f0c43?w=800&q=80"
+      "https://images.unsplash.com/photo-1509631179647-0177331693ae?w=800&q=80"
     ],
     rating: 4.6,
     reviewCount: 89,
@@ -354,7 +354,7 @@ export const products: Product[] = [
     price: 65,
     images: [
       "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=800&q=80",
-      "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=800&q=80"
+      "https://images.unsplash.com/photo-1597932799356-2d43d37a6405?w=800&q=80"
     ],
     rating: 4.4,
     reviewCount: 67,
@@ -370,7 +370,7 @@ export const products: Product[] = [
     price: 210,
     images: [
       "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=800&q=80",
-      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=800&q=80"
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&q=80"
     ],
     rating: 4.8,
     reviewCount: 145,
@@ -381,12 +381,12 @@ export const products: Product[] = [
   },
   {
     id: "23",
-    name: "Kids' Knit Sweater",
+    name: "Kids Knit Sweater",
     category: "Kids",
     price: 40,
     images: [
       "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=800&q=80",
-      "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=800&q=80"
+      "https://images.unsplash.com/photo-1519238396265-2ee87bd4362e?w=800&q=80"
     ],
     rating: 4.7,
     reviewCount: 54,
@@ -402,8 +402,8 @@ export const products: Product[] = [
     price: 395,
     originalPrice: 495,
     images: [
-      "https://images.unsplash.com/photo-1520975954732-57dd22299614?w=800&q=80",
-      "https://images.unsplash.com/photo-1520975954732-57dd22299614?w=800&q=80"
+      "https://images.unsplash.com/photo-1548366086-7f1b76106622?w=800&q=80",
+      "https://images.unsplash.com/photo-1490578474895-699cd4e2cf59?w=800&q=80"
     ],
     rating: 4.9,
     reviewCount: 88,
@@ -419,7 +419,7 @@ export const products: Product[] = [
     price: 55,
     images: [
       "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?w=800&q=80",
-      "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?w=800&q=80"
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800&q=80"
     ],
     rating: 4.6,
     reviewCount: 42,

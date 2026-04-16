@@ -9,11 +9,10 @@ import { cn } from "@/lib/utils";
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const [isCartOpen, setIsCartOpen] = useState(false);
   const [theme, setTheme] = useState<"light" | "dark">("light");
-  
+
   const [location] = useLocation();
-  const { cartCount } = useCart();
+  const { cartCount, isCartOpen, openCart, closeCart } = useCart();
   const { items: wishlistItems } = useWishlist();
 
   useEffect(() => {
@@ -119,7 +118,7 @@ export function Navbar() {
             </Link>
             <button 
               className="text-foreground hover:text-accent transition-colors relative"
-              onClick={() => setIsCartOpen(true)}
+              onClick={openCart}
               data-testid="btn-cart-toggle"
             >
               <ShoppingBag className="w-5 h-5" />
@@ -161,7 +160,7 @@ export function Navbar() {
         </nav>
       </div>
 
-      <CartDrawer isOpen={isCartOpen} onClose={() => setIsCartOpen(false)} />
+      <CartDrawer isOpen={isCartOpen} onClose={closeCart} />
     </>
   );
 }

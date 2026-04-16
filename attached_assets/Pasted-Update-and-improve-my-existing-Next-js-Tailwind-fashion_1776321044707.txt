@@ -1,0 +1,123 @@
+Update and improve my existing Next.js + Tailwind fashion eCommerce store with the following fixes and enhancements.
+
+---
+
+1. AUTO OPEN CART DRAWER
+
+---
+
+* When user clicks "Add to Cart":
+
+  * Automatically open the Cart Drawer (slide from right)
+* Implement using global state (Context API or Zustand):
+
+  * Add a boolean state: isCartOpen
+  * Set isCartOpen = true when product is added
+* Add smooth animation using Framer Motion
+
+---
+
+2. SIZE GUIDE POPUP (IMPORTANT)
+
+---
+
+* On Product Detail Page:
+
+  * Add a "Size Guide" link near size selector
+* When clicked:
+
+  * Open a modal popup
+
+Modal content:
+
+* Title: "Size Guide"
+
+* Table layout:
+
+  * Sizes (S, M, L, XL)
+  * Chest, Waist measurements (dummy values)
+
+* Add close button (top right)
+
+* Add backdrop overlay (dark transparent background)
+
+* Animate modal (fade + scale in)
+
+---
+
+3. FIX PRODUCT IMAGES (IMPORTANT)
+
+---
+
+* Some product cards are missing images → FIX THIS
+
+Steps:
+
+* Ensure every product has at least 2 image URLs
+
+* Use high-quality Unsplash fashion images:
+  Examples:
+
+  * https://source.unsplash.com/600x800/?fashion,model
+  * https://source.unsplash.com/600x800/?clothing
+  * https://source.unsplash.com/600x800/?streetwear
+
+* Add fallback image:
+
+  * If image fails → show placeholder
+
+* Use Next.js <Image /> component with:
+
+  * proper width/height
+  * object-cover
+  * rounded corners
+
+---
+
+4. PRODUCT CARD IMPROVEMENTS
+
+---
+
+* Ensure all cards display:
+
+  * Image (no empty space)
+  * Product name
+  * Price
+  * Rating stars
+
+* Add:
+
+  * Hover image swap (second image)
+  * Quick Add button overlay
+
+---
+
+5. ERROR HANDLING
+
+---
+
+* If product image is missing:
+
+  * Show default placeholder image
+* Prevent UI breaking if data is incomplete
+
+---
+
+6. OPTIONAL UX IMPROVEMENTS
+
+---
+
+* Add toast message:
+
+  * "Item added to cart"
+* Add small cart icon animation when item added
+
+---
+
+## FINAL REQUIREMENT
+
+* Do NOT break existing layout
+* Keep premium UI intact
+* Ensure everything works smoothly
+
+Return only updated code sections and new components if needed.
